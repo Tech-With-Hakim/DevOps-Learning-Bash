@@ -1,0 +1,7 @@
+#!/bin/bash 
+
+# set -o  nounset , works same as set u and stops script if encounters any unset varibales 
+
+# set -o errexit , works same as set e exit if if run commands and returns anything other than a non zero exit code will stop script right there 
+
+# set -o pipefail , changes pipeline exit status, normally takes exit status of last pipe but with pipefail it will fail the pipeline code if exit staus returns as not zero specially the pipe that failed.if one returns as non zero the overall pipeline returns as non zero

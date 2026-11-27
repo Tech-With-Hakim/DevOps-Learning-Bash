@@ -1,0 +1,12 @@
+#!/bin/bash
+
+set -x
+
+echo " Starting the script "
+
+x=10
+y=20
+
+z=$(( x + y ))
+
+echo " The value of z is : $z "

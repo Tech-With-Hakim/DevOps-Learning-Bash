@@ -1,0 +1,13 @@
+#!/bin/bash
+
+write_to_file() {
+
+local file_path="$1"
+local data="$2"
+
+echo " $file_path " >> "$data"
+
+}
+
+write_to_file "Hello" "read.txt"
+

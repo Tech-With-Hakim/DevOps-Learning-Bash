@@ -1,0 +1,18 @@
+#!/bin/bash
+
+compare_checksums()  {
+
+local checksum1="$1"
+local checksum2="$2"
+
+if [[ "$checksum1"=="$checksum2" ]] ; then
+ echo "Checksum matched : File intact "
+
+ else
+
+ echo " Checksum do not macth : File is not intact "
+
+ fi 
+ }
+
+ compare_checksums "123" "123"

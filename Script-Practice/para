@@ -1,0 +1,13 @@
+#!/bin/bash
+
+Param() {
+
+echo "Number of arguemnts : $# "
+echo " Script name : $0 "
+echo " Name : $1 "
+echo " City : $2 "
+echo " Total : $# "
+
+}
+
+Param "Sam" "London"

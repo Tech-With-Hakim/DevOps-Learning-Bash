@@ -1,0 +1,6 @@
+#!/bin/bash
+
+echo " Shell : $SHELL "
+echo " Current Directory : $PWD "
+echo " Excutable paths : $PATH "
+echo " Default Launguage : $LANG "

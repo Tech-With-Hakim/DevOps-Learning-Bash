@@ -1,0 +1,16 @@
+#!/bin/bash
+
+for (( count=1 ; count<=10 ; count++ ))
+ do 
+	
+if [ $count -eq 5 ] || [ $count -eq 8 ]
+
+then 
+
+continue 
+
+fi
+
+echo " Count : $count "
+
+done

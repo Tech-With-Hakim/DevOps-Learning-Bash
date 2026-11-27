@@ -1,0 +1,21 @@
+#!/bin/bash
+
+Hello_World() {
+
+echo "Hello World "
+
+
+}
+
+Hello_World
+
+greet_person() {
+
+name="$1"
+ echo " Hello $name "
+}
+
+greet_person " $1 "
+
+
+

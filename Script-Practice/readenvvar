@@ -1,0 +1,9 @@
+#!/bin/bash
+
+echo " Home Directory : $HOME "
+
+echo " Current users : $USER "
+
+echo " OS type : $OSTYPE "
+
+# can set local variables to enviromental varibales so its easier to refrence 

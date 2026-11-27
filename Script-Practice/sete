@@ -1,0 +1,9 @@
+#!/bin/bash
+
+set -e 
+
+echo " Before the script"
+
+ls 
+
+echo " After the script "
